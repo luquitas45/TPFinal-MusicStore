@@ -1,0 +1,36 @@
+.nav-bar {
+  background-color: var(--primary-color); /* El violeta oscuro #311D7E */
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.nav-bar a {
+  color: var(--white);
+  padding: 15px 25px;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-bottom: 4px solid transparent;
+  transition: all 0.3s ease;
+}
+
+/* Efecto Hover con el color Oro */
+.nav-bar a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--highlight-color); /* Amarillo #FFBF15 */
+  border-bottom-color: var(--highlight-color);
+}
+
+@media (max-width: 768px) {
+  .nav-bar {
+    flex-direction: column;
+  }
+  .nav-bar a {
+    width: 100%;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}

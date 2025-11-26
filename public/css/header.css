@@ -1,0 +1,150 @@
+.header {
+  background-color: var(--primary);
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  box-shadow: var(--shadow);
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logotipo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: var(--primary-color);
+  text-decoration: none; /* Importante para que no se subraye */
+  margin-left: 25px;
+}
+.logo img {
+  height: 40px;
+  width: auto; /* Mantiene proporción */
+}
+
+/* Navegación derecha */
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  list-style: none; /* Quita los puntos de lista */
+  margin-right: 25px;
+}
+
+/* Botón de Cuenta */
+.account-dropdown {
+  position: relative;
+}
+
+.account-btn {
+  background: transparent;
+  border: 1px solid #ddd;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+  color: var(--text-dark);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.account-btn:hover {
+  background-color: var(--primary-color);
+  color: var(--white);
+  border-color: var(--primary-color);
+}
+
+/* Menú Desplegable */
+.account-menu {
+  display: none;
+  position: absolute;
+  top: 120%; /* Un poco más separado del botón */
+  right: 0;
+  background: var(--white);
+  width: 200px;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  padding: 15px;
+  z-index: 1001;
+  border: 1px solid #eee;
+}
+
+.account-menu.show {
+  display: block;
+}
+
+.dropdown-title {
+  font-size: 0.8rem;
+  color: #999;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.dropdown-link {
+  display: block;
+  padding: 10px;
+  color: var(--text-dark);
+  border-radius: 4px;
+  transition: 0.2s;
+  text-decoration: none;
+}
+
+.dropdown-link:hover {
+  background-color: var(--bg-light);
+  color: var(--accent-color);
+}
+
+/* Botones dentro del menú (Login/Register) */
+.login-btn {
+  width: 100%;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.new-here {
+  font-size: 0.85rem;
+  text-align: center;
+}
+.new-here a {
+  color: var(--accent-color);
+  font-weight: bold;
+}
+
+/* --- CARRITO (LA CORRECCIÓN ESTÁ AQUÍ) --- */
+
+.cart-link {
+  position: relative;
+  display: flex; /* Ayuda a centrar la imagen */
+  align-items: center;
+  text-decoration: none;
+}
+
+/* ¡ESTO ES LO QUE FALTABA! Controlar el tamaño de la imagen */
+.cart-link img {
+  width: 28px; /* Tamaño fijo razonable */
+  height: 28px;
+  object-fit: contain;
+}
+
+.cart-badge {
+  background-color: var(--accent-color);
+  color: white;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 10px;
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  font-weight: bold;
+  border: 1px solid white; /* Para que se separe visualmente del icono */
+  min-width: 18px;
+  text-align: center;
+}

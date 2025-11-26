@@ -1,0 +1,150 @@
+/* Contenedor principal del carrito (centrado y con margen) */
+.cart-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* --- ESTADO VACÍO --- */
+.empty-cart {
+  text-align: center;
+  padding: 50px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.empty-cart-img {
+  width: 80px;
+  opacity: 0.5;
+  margin-bottom: 20px;
+}
+
+.empty-cart h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.empty-cart p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* Botón para volver a la tienda */
+.btn-shop {
+  display: inline-block;
+  padding: 10px 25px;
+  background: #333;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.btn-shop:hover {
+  background: #555;
+}
+
+/* --- TABLA DEL CARRITO --- */
+.cart-container {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.cart-table th,
+.cart-table td {
+  padding: 20px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-table th {
+  background-color: #333; /* Encabezado oscuro */
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+.product-cell strong {
+  color: #333;
+  font-size: 1.1rem;
+}
+
+/* Botón Eliminar (antes era un link rojo inline) */
+.btn-remove {
+  color: #e74c3c;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.btn-remove:hover {
+  color: #c0392b;
+  text-decoration: underline;
+}
+
+/* --- RESUMEN DE COMPRA --- */
+.cart-summary {
+  background: #f9f9f9;
+  padding: 30px;
+  text-align: right;
+  border-top: 1px solid #eee;
+}
+
+.cart-summary h3 {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.cart-summary h3 span {
+  color: #2ecc71; /* Verde dinero */
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.cart-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn-clear {
+  color: #777;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.btn-clear:hover {
+  color: #e74c3c;
+}
+
+.btn-checkout {
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn-checkout:hover {
+  background-color: #27ae60;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(46, 204, 113, 0.3);
+}

@@ -1,0 +1,66 @@
+.footer {
+  /* Usamos el gradiente de Violeta a Magenta */
+  background: var(--primary-color);
+  color: var(--white);
+  padding: 60px 20px 20px;
+  text-align: center;
+  margin-top: 80px;
+  border-top: 5px solid var(--highlight-color); /* Borde dorado arriba */
+}
+
+.social-icon {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1); /* Círculo semitransparente */
+  transition: all 0.3s ease;
+}
+
+.icon img {
+  width: 24px;
+  height: 24px;
+  filter: invert(1);
+}
+
+/* Al pasar el mouse, se pone Naranja Fuego */
+.icon:hover {
+  background-color: var(--color-orange);
+  transform: translateY(-5px) rotate(10deg);
+  box-shadow: 0 5px 15px rgba(243, 84, 28, 0.4);
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.menu-icon {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.menu-icon:hover {
+  color: var(--white);
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.text-rights {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.5);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 20px;
+}

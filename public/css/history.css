@@ -1,0 +1,92 @@
+/* Contenedor principal */
+.history-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Estado Vacío */
+.empty-history {
+  text-align: center;
+  padding: 60px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.empty-history p {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.btn-shop {
+  display: inline-block;
+  background: #333;
+  color: white;
+  padding: 10px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.btn-shop:hover {
+  background: #555;
+}
+
+/* Tabla de Historial */
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  margin-top: 20px;
+}
+
+.history-table th,
+.history-table td {
+  padding: 15px 20px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.history-table th {
+  background-color: #333;
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+/* Etiquetas de Estado (Badges) */
+.badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: white;
+  text-transform: uppercase;
+}
+
+/* Colores según el estado (Igual que en Admin) */
+.state-1 {
+  background-color: #f39c12;
+} /* Iniciada - Naranja */
+.state-2 {
+  background-color: #3498db;
+} /* Aceptada - Azul */
+.state-3 {
+  background-color: #2ecc71;
+} /* Enviada - Verde */
+.state-4 {
+  background-color: #e74c3c;
+} /* Cancelada - Rojo */
+
+/* Celda de Total */
+.total-cell {
+  font-weight: bold;
+  color: #333;
+}

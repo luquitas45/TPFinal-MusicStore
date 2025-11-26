@@ -1,0 +1,114 @@
+/* --- VARIABLES GLOBALES (Paleta Synthwave) --- */
+:root {
+  /* Tu nueva paleta */
+  --color-deep-purple: #311d7e;
+  --color-purple: #690486;
+  --color-magenta: #a8186f;
+  --color-pink: #ca1854;
+  --color-orange: #f3541c;
+  --color-gold: #ffbf15;
+
+  /* Asignación de roles */
+  --primary-color: var(
+    --color-deep-purple
+  ); /* Fondos oscuros y textos fuertes */
+  --secondary-color: var(--color-purple); /* Detalles de diseño */
+  --accent-color: var(--color-orange); /* BOTONES DE COMPRA (Importante) */
+  --highlight-color: var(--color-gold); /* Badges, estrellas, hovers */
+
+  --text-dark: #222;
+  --text-light: #666;
+  --bg-light: #f8f9fa;
+  --white: #ffffff;
+
+  --shadow: 0 4px 15px rgba(49, 29, 126, 0.15); /* Sombra con tinte violeta */
+  --radius: 12px;
+
+  /* Un gradiente maestro para usar en varios lados */
+  --main-gradient: linear-gradient(
+    135deg,
+    var(--color-deep-purple) 0%,
+    var(--color-magenta) 100%
+  );
+}
+
+/* --- RESET BÁSICO --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: "Inter", sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* --- ESTRUCTURA --- */
+body {
+  display: flex;
+  flex-direction: column;
+}
+.main-content {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* --- ESTILOS GENÉRICOS --- */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s;
+}
+ul {
+  list-style: none;
+}
+
+/* Títulos con el gradiente */
+.titles,
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin: 50px 0 30px 0;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--primary-color);
+}
+
+/* Separador */
+.separator {
+  height: 4px;
+  width: 80px;
+  background: var(--primary-color);
+  margin: 0 auto 40px;
+  border-radius: 2px;
+}
+
+/* Alertas */
+.alert {
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: var(--radius);
+  text-align: center;
+  color: white;
+  font-weight: bold;
+}
+.alert-danger {
+  background-color: var(--color-pink);
+}
+.alert-success {
+  background-color: var(--color-green, #2ecc71);
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
